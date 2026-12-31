@@ -126,11 +126,13 @@ export const clientWork = [
  *  into /public/certificates and the Certificate View shows it automatically. */
 export const certificates: { slug: string; name: string; issuer?: string; field: string }[] = [
   { slug: 'odoo-developer', name: 'Odoo Developer', field: 'ERP' },
-  { slug: 'full-stack-python', name: 'Full Stack Python Developer', field: 'Engineering' },
-  { slug: 'aws-devops', name: 'AWS and DevOps', field: 'Cloud' },
-  { slug: 'fortinet-fca', name: 'Fortinet Certified Associate (FCA)', issuer: 'Fortinet', field: 'Security' },
-  { slug: 'huawei-hccda', name: 'Huawei Cloud Certified Developer Associate (HCCDA)', issuer: 'Huawei', field: 'Cloud' },
-  { slug: 'zero-trust', name: 'Zero Trust Associate', field: 'Security' },
+  { slug: 'huawei-hccdp', name: 'Huawei Certified Cloud Developer Professional (HCCDP), Solution Architectures', issuer: 'Huawei · Aug 2026', field: 'Cloud' },
+  { slug: 'huawei-hccda', name: 'Huawei Certified Cloud Developer Associate (HCCDA)', issuer: 'Huawei · Jun 2026', field: 'Cloud' },
+  { slug: 'fortinet-fca', name: 'Fortinet Certified Associate Cybersecurity (FCA)', issuer: 'Fortinet · Dec 2025', field: 'Security' },
+  { slug: 'zero-trust', name: 'Zero Trust Certified Associate (ZTCA)', issuer: 'Zscaler · Feb 2024', field: 'Security' },
+  { slug: 'zscaler-fundamentals', name: 'Cybersecurity Fundamentals Associate', issuer: 'Zscaler · Feb 2024', field: 'Security' },
+  { slug: 'postman-api-expert', name: 'Postman API Expert', issuer: 'Canvas Credentials · Nov 2024', field: 'Engineering' },
+  { slug: 'full-stack-python', name: 'Python Full Stack Developer', issuer: 'iHub Info Systems · Nov 2023', field: 'Engineering' },
 ];
 export const certifications = certificates.map((c) => c.name);
 
