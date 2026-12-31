@@ -8,6 +8,15 @@ export default defineConfig({
   },
   build: {
     outDir: 'dist',
-    sourcemap: true,
+    sourcemap: false,
+    chunkSizeWarningLimit: 700,
+    rollupOptions: {
+      output: {
+        // Long-lived vendor chunks: three.js changes rarely, so it stays cached across deploys.
+        manualChunks(id) {
+          if (id.includes('node_modules/three/')) return 'three';
+        },
+      },
+    },
   },
-}); 
+});
